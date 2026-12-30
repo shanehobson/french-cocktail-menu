@@ -25,6 +25,7 @@
   --ivory: #f4ecdb;
   --ivory-soft: #cfc6b4;
   --gold: #c9a55c;
+  --gold-light: #ecd3a0;
   --serif: 'Cormorant Garamond', Garamond, 'Times New Roman', serif;
   --sans: 'Jost', 'Avenir Next', system-ui, sans-serif;
 }
@@ -47,6 +48,16 @@ body {
   color: var(--ivory);
   font-family: var(--serif);
   text-align: center;
+  text-shadow: 0 1px 10px rgba(12, 13, 24, 0.9);
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(180deg, rgba(12, 13, 24, 0.5) 0%, rgba(12, 13, 24, 0.62) 100%),
+    url('/images/pier.webp') center 60% / cover;
 }
 
 .fireworks {
@@ -78,7 +89,7 @@ body {
     transform: scale(0.15);
   }
   18% {
-    opacity: 0.5;
+    opacity: 0.8;
     transform: scale(0.95);
   }
   60%,
@@ -141,7 +152,7 @@ h2 {
 
 .flavor {
   margin-top: 0.6rem;
-  color: var(--gold);
+  color: var(--gold-light);
   font-size: 1.35rem;
   font-style: italic;
   line-height: 1.35;
@@ -173,7 +184,7 @@ footer {
 
 .credits {
   margin-top: 2rem;
-  color: #928b7e;
+  color: var(--ivory-soft);
   font-family: var(--sans);
   font-size: 0.75rem;
   line-height: 1.6;
