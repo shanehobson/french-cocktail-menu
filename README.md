@@ -21,5 +21,5 @@ To take the site down, run `npm run destroy -w infra`.
 All three photos have been cropped and color-adjusted.
 
 - French Lemon Martini: [Pexels](https://www.pexels.com/photo/clear-cocktail-glass-with-yellow-liquid-7828073/)
-- French 75: [Missvain, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Phatsy_Kline%27s_Parlor_Lounge_-_December_2021_-_Sarah_Stierch_01.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Jack Rose: [Sami Aksu, Pexels](https://www.pexels.com/photo/glass-with-red-drink-10484519/)
+- French 75: [Missvain, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Phatsy_Kline%27s_Parlor_Lounge_-_December_2021_-_Sarah_Stierch_01.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
