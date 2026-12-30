@@ -1,0 +1,17 @@
+{
+  "name": "nye-french-cocktail-menu",
+  "private": true,
+  "workspaces": [
+    "infra"
+  ],
+  "scripts": {
+    "dev": "python3 -m http.server 8080 --directory site",
+    "typecheck": "npm run typecheck -w infra",
+    "deploy": "npm run deploy -w infra"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
