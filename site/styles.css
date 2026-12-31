@@ -21,7 +21,7 @@
 }
 
 :root {
-  --night: #0c0d18;
+  --night: #101a45;
   --ivory: #f4ecdb;
   --ivory-soft: #cfc6b4;
   --gold: #c9a55c;
@@ -36,7 +36,8 @@
 }
 
 html {
-  background: var(--night);
+  min-height: 100%;
+  background: linear-gradient(180deg, #1b2456 0%, var(--night) 100%);
   -webkit-text-size-adjust: 100%;
 }
 
@@ -48,16 +49,6 @@ body {
   color: var(--ivory);
   font-family: var(--serif);
   text-align: center;
-  text-shadow: 0 1px 10px rgba(12, 13, 24, 0.9);
-}
-
-.backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: -2;
-  background:
-    linear-gradient(180deg, rgba(12, 13, 24, 0.5) 0%, rgba(12, 13, 24, 0.62) 100%),
-    url('/images/pier.webp') center 60% / cover;
 }
 
 .fireworks {
