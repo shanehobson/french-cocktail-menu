@@ -19,7 +19,7 @@ Create a polished, static, single-page cocktail menu for a private New Year's Ev
 
 *Bright, floral, and citrus-forward.*
 
-Tanqueray gin, St-Germain elderflower liqueur, and fresh lemon juice.
+Vodka, St-Germain elderflower liqueur, and fresh lemon juice.
 
 **Photograph:** A pale, slightly cloudy yellow cocktail served in a chilled coupe or martini glass with a delicate lemon twist. No sugared rim.
 
